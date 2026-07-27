@@ -1,0 +1,31 @@
+{
+  "name": "@elenajs/svelte",
+  "version": "0.0.1",
+  "private": true,
+  "author": "Elena <hi@elenajs.com>",
+  "homepage": "https://elenajs.com/",
+  "license": "MIT",
+  "packageManager": "pnpm@10.20.0+sha256.47a3352808501b8d1ef20112273b6a5dcfa53d28a55bcce36d268e878bd6bfe9",
+  "description": "Demo: Using Elena web components with Svelte",
+  "type": "module",
+  "engines": {
+    "node": ">= 20",
+    "yarn": "please-use-npm"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@elenajs/components": "^1.0.0",
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "prettier": "3.8.1",
+    "prettier-plugin-svelte": "^3.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

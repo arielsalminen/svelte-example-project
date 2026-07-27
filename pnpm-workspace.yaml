@@ -1,0 +1,12 @@
+ignoredBuiltDependencies:
+  - esbuild
+  - nx
+  - sharp
+
+minimumReleaseAge: 10080
+
+minimumReleaseAgeExclude:
+  - '@elenajs/*'
+
+onlyBuiltDependencies:
+  - esbuild
